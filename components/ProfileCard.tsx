@@ -77,7 +77,7 @@ const ProfileCard: React.FC = () => {
                                     </svg>
                                 </div>
                                 <div>
-                                    <p className="text-white font-medium text-sm sm:text-base">+66 (098) 123-4567</p>
+                                    <p className="text-white font-medium text-sm sm:text-base">+66 (092) 595-3454</p>
                                 </div>
                             </div>
                         </div>
